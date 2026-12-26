@@ -47,5 +47,5 @@
     "url": "https://github.com/wojtekmaj/react-lifecycle-methods-diagram.git"
   },
   "funding": "https://github.com/wojtekmaj/react-lifecycle-methods-diagram?sponsor=1",
-  "packageManager": "yarn@4.17.1"
+  "packageManager": "yarn@4.19.0"
 }

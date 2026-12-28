@@ -12,7 +12,7 @@ export default function Updating({ advanced }: UpdatingProps) {
   return advanced ? (
     <Section advanced name="Updating" col={2} colspan={3}>
       <Subsection col={2}>
-        <Initiator secondary doc={false} name="New props" row={1} />
+        <Initiator secondary doc={false} name="Parent render" row={1} />
         <Arrow />
         <Method
           name="static getDerivedStateFromProps"
@@ -157,7 +157,7 @@ export default function Updating({ advanced }: UpdatingProps) {
   ) : (
     <Section name="Updating" col={2} colspan={3}>
       <Subsection col={2}>
-        <Initiator secondary doc={false} name="New props" row={1} />
+        <Initiator secondary doc={false} name="Parent render" row={1} />
         <Arrow />
         <Method main name="render" key="render" type="render" col={1} row={2} colspan={4} />
         <Method

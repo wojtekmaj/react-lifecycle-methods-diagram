@@ -8,7 +8,7 @@
   "Updating": "Përditësimi",
   "Unmounting": "Çmontimi",
   "“{name} phase”": "Faza “{name}”",
-  "New props": "props të reja",
+  "Parent render": "Renderimi i prindit",
   "Pure and has no side effects. May be paused, aborted or restarted by React.": "Puro dhe pa efekte anësore. Mund të pezullohet, abortohet ose të rinisë nga e para prej React-it.",
   "Can read the DOM.": "Mund të lexojë DOM-in.",
   "Can work with DOM, run side effects, schedule updates.": "Mund të punojë me DOM-in, të egzekutojë efekte anësore dhe të planifikojë përditësime.",

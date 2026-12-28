@@ -8,15 +8,10 @@ type DocLinkLinkProps = {
 };
 
 function DocLinkLink({ docname, name }: DocLinkLinkProps) {
-  const translatedName = useTranslation(name);
   const translatedTitle = useTranslation('Read docs for {name} (opens in a new tab)', { name });
   const translatedHref = useTranslation('//reactjs.org/docs/react-component.html#{docname}', {
     docname,
   });
-
-  const isEnglish = name === translatedName;
-
-  const children = splitUpperCase(isEnglish ? translatedName : name);
 
   return (
     <a
@@ -24,9 +19,9 @@ function DocLinkLink({ docname, name }: DocLinkLinkProps) {
       target="_blank"
       rel="noopener noreferrer"
       title={translatedTitle}
-      dir={isEnglish ? 'ltr' : undefined}
+      dir="ltr"
     >
-      {children}
+      {splitUpperCase(name)}
     </a>
   );
 }
@@ -40,7 +35,7 @@ function DocLinkSpan({ name }: DocLinkSpanProps) {
 
   const isEnglish = name === translatedName;
 
-  const children = splitUpperCase(isEnglish ? translatedName : name);
+  const children = isEnglish ? splitUpperCase(name) : translatedName;
 
   return <span dir={isEnglish ? 'ltr' : undefined}>{children}</span>;
 }
